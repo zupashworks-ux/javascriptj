@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //     const = [90, 20, 30, 50, 10, 20];
+        //    let tm = 0;
+        //    for (let i=0; i<6; i++);
+        //    if (marks[i] < 300){
+        //     tm=0
+        //     break;
+        //    }
+        //    else{
+        //     tm = tm + mark[i]
+        //    }
+        //    if(tm != 0);{
+        //    console.log("total is;",tm);
+        //    }
+        //    {
+        //     console.log("no total subjects fail");
+        //    }
+
+        const m = [90, 55, 60, 50, 80, 50];
+        let t = 0;
+        for(let i = 0; i < 6; i++){
+            if(m[i] < 50){
+                console.log(i);
+                t = 0;
+                break;
+            }
+            else{
+                t = t + m[i];
+            }
+            // console.log(m[i]);#
+        }
+        if(t != 0){
+            let percentage = (t / 510) * 100;
+            console.log("Congrats!!!! You Pass");
+            console.log("Total Obtained...", t);
+            console.log("percentage:", percentage + "%");
+        }
+        else{
+            console.log("Unluckly.... You Fail !!! Try Next Time....");
+        }
+        // console.log("Total: ",t);
+        // console.log("Outside...");
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>IF-Else JS</title>
+</head>
+<body>
+    <h1>Javascript If-Else Statement</h1>
+    <script>
+        // let a = 30;
+        // let b = 20;
+        // let c = 10;
+        // if(a > b){
+        //     document.write("A is Greater than B...");
+        // }
+        // else{
+        //     document.write("B is Greater than A...");
+        // }
+        // if(a > b && a > c){
+        //     document.write("A is Greater than B and C...");
+        // }
+        // else if(b > a && b > c){
+        //     document.write("B is Greater than A and C...");
+        // }
+        // else{
+        //     document.write("C is Greater than A and B...");
+        // }
+        
+        // Let say we have record for 5 products and price from 100 to 200 for each product and now find the total for those products and also add the discount to the customer if the total bill more than 750 then apply 15 discount and then calculate the discounted value if no discount then 5% VAT (tax) add in the total bill
+        // let a = 300;
+        // let b = 800;
+        // let bill = 750;
+        // let discounted = 15%;
+        // if(a > bill && b > bill){
+        //     calculate(a-discounted);
+        //     document.write("calculated");
+        // }
+        let p1, p2, p3, p4, p5;
+        p1 = 150;
+        p2 = 200;
+        p3 = 200;
+        p4 = 110;
+        p5 = 100;
+
+        let total, discount = 0;
+        total = p1+p2+p3+p4+p5;
+        console.log("Total Without Discount: ",total)
+        if(total > 750){
+             let DIS = total*0.15;
+             total = total + DIS;
+            total = total - (total*0.15);
+            console.log("Your DIS is:", DIS);
+            console.log("Discounted Total: ",total);
+        }
+        else{
+            let VAT = total*0.05;
+            total = total + VAT;
+            console.log("Your VAT is:", VAT)
+            console.log("Total with VAT:", total)
+        }
+
+    </script>
+</body>
+</html>

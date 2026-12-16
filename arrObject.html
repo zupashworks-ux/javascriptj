@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>JS Array Object</title>
+</head>
+<body>
+    <h1>Array Objects in JS</h1>
+    <script>
+        // const marks = [60, 75, 70, 80, 85, 65];
+        // Array Index alwaays start from index 0 
+        // console.log(marks[0]);
+        // console.log(marks[1]);
+        // console.log(marks[2]);
+        // console.log(marks[3]);
+        // console.log(marks[4]);
+        // console.log(marks[5]);
+
+        // Use For Loop in JS
+        // console.log("Output using FOR LOOP");
+        // By default increment by 1 so we use i++
+        // for(let i=0; i<6; i++){
+        //     console.log(marks[i]);
+        // }
+
+        // Find the total obtained marks of a student
+        // rks + marks[i]?
+        // console.log("Total Obtained Marks:",totalmadon't calculate the z
+        // check every subject marks if any marks less than 50 then fail and don't calculate the total marks
+        
+        // const marks = [91, 59, 71, 56, 70, 50];
+        // let tm = 0;
+        // for(let i=0; i<6; i++){
+        //     tm = tm + marks[i]
+        // }
+        
+        // const marks = [91, 59, 71, 56, 70, 50];
+        // let fail = false;
+        // let totalmarks = 0;
+        // for(let i = 0; i < 6; i++){
+        //     if (marks < 50){
+        //         fail = true;
+        //     }
+        // totalmarks = totalmarks + marks;
+        // }
+        // if (fail) {
+        //     console.log("fail");
+        // } else {
+        //     console.log("total obtained marks:",totalmarks);
+        // }
+        const marks = [91, 55, 71, 56, 70, 50];
+        let tm = 0;
+        for(let i=0; i<6; i++){
+            if(marks[i] < 50){
+                // console.log(marks[i]);
+                tm=0
+                break;
+            }
+            else{
+                tm = tm + marks[i]
+            }
+        }
+        if(tm != 0){
+            console.log("Total is:", tm);
+        }
+        else{
+            console.log("No Total Subject Fail");
+        }
+
+    </script>
+</body>
+</html>
