@@ -38,13 +38,20 @@
     // }
     // weather
     // password
-    let password = "1234";
-    let enteredpassword = "1334";
-    if(enteredpassword === password){
-        console.log("welcome");
-    }
-    else{
-        console.log("wrong password");
+    // let password = "1234";
+    // let enteredpassword = "1334";
+    // if(enteredpassword === password){
+    //     console.log("welcome");
+    // }
+    // else{
+    //     console.log("wrong password");
+    // }
+    function logincheck(name, password){
+        if(password =="1234"){
+            return "welcome" + name;
+        } else {
+            return "wrong";
+        }
     }
  </script>
 </body>
